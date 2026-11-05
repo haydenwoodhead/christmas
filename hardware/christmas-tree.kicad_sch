@@ -5221,9 +5221,21 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 289.56 12.7)
+		(end 332.74 58.42)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cf7a162f-6874-4aaf-8445-e94008acd145")
+	)
 	(text "User button"
 		(exclude_from_sim no)
-		(at 384.302 69.342 0)
+		(at 312.928 49.784 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5476,7 +5488,7 @@
 		(uuid "a28124aa-64cd-48c9-af2a-ed553af4239f")
 	)
 	(no_connect
-		(at 358.14 43.18)
+		(at 311.15 35.56)
 		(uuid "a86fcc50-5603-40b0-92e0-4b6c1e272c90")
 	)
 	(no_connect
@@ -5492,7 +5504,7 @@
 		(uuid "df6bc006-8473-49d2-9a76-98adc117393d")
 	)
 	(no_connect
-		(at 368.3 35.56)
+		(at 321.31 27.94)
 		(uuid "df6c2f83-23fc-42f6-9283-6f6e0b3d5b74")
 	)
 	(wire
@@ -5557,7 +5569,7 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 35.56) (xy 358.14 35.56)
+			(xy 298.45 27.94) (xy 311.15 27.94)
 		)
 		(stroke
 			(width 0)
@@ -5594,6 +5606,16 @@
 			(type default)
 		)
 		(uuid "0951c9e3-cb15-4690-b826-9a9c961dcffb")
+	)
+	(wire
+		(pts
+			(xy 326.39 60.96) (xy 363.22 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ad0c042-349d-48e8-9b78-aae418513014")
 	)
 	(wire
 		(pts
@@ -5977,6 +5999,26 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 71.12) (xy 331.47 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aa74021-c04d-4f24-a4f1-ff3f403b5898")
+	)
+	(wire
+		(pts
+			(xy 331.47 96.52) (xy 331.47 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c9c6602-d2bf-43db-afef-7468750156c3")
+	)
+	(wire
+		(pts
 			(xy 257.81 213.36) (xy 250.19 213.36)
 		)
 		(stroke
@@ -6247,6 +6289,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 96.52) (xy 363.22 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ae442ba-f004-4016-9dfb-94b677b65f72")
+	)
+	(wire
+		(pts
 			(xy 163.83 130.81) (xy 163.83 132.08)
 		)
 		(stroke
@@ -6277,6 +6329,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 71.12) (xy 370.84 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c303b4f-6f50-4539-8d86-e160dd410036")
+	)
+	(wire
+		(pts
 			(xy 31.75 80.01) (xy 31.75 82.55)
 		)
 		(stroke
@@ -6294,6 +6356,16 @@
 			(type default)
 		)
 		(uuid "2e11a629-49c4-4d45-8091-407f285673c2")
+	)
+	(wire
+		(pts
+			(xy 358.14 74.93) (xy 363.22 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ec87e9a-e281-49d6-a8e1-faa654d968ee")
 	)
 	(wire
 		(pts
@@ -6324,6 +6396,16 @@
 			(type default)
 		)
 		(uuid "305c823e-ba1e-4aa1-bab1-6d3dfd13d16c")
+	)
+	(wire
+		(pts
+			(xy 402.59 74.93) (xy 402.59 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30764446-3dfe-4848-8882-f7173cac0197")
 	)
 	(wire
 		(pts
@@ -6387,6 +6469,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 72.39) (xy 378.46 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "348d7ea6-b3b2-475b-8226-c07824dc1ecc")
+	)
+	(wire
+		(pts
 			(xy 378.46 238.76) (xy 370.84 238.76)
 		)
 		(stroke
@@ -6424,6 +6516,26 @@
 			(type default)
 		)
 		(uuid "35f0226f-6778-4c96-9f64-b3f02bf53e6e")
+	)
+	(wire
+		(pts
+			(xy 365.76 60.96) (xy 402.59 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36840c10-ce32-48cf-be2c-33c4c6f1e1bf")
+	)
+	(wire
+		(pts
+			(xy 363.22 72.39) (xy 358.14 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393908ae-bf30-4104-9238-3aae24eca3b2")
 	)
 	(wire
 		(pts
@@ -6467,16 +6579,6 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 101.6) (xy 363.22 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ebf3a44-dd85-4963-81cf-649e742390ae")
-	)
-	(wire
-		(pts
 			(xy 264.16 36.83) (xy 264.16 26.67)
 		)
 		(stroke
@@ -6514,6 +6616,16 @@
 			(type default)
 		)
 		(uuid "403ca717-d6a9-490f-8d84-dfcd804d79e6")
+	)
+	(wire
+		(pts
+			(xy 370.84 74.93) (xy 370.84 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40644aad-f0fa-430b-9814-6e9a087be7c8")
 	)
 	(wire
 		(pts
@@ -6717,6 +6829,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 92.71) (xy 331.47 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ad98af2-8253-4a11-ba44-1fb90f40ac06")
+	)
+	(wire
+		(pts
 			(xy 116.84 39.37) (xy 120.65 39.37)
 		)
 		(stroke
@@ -6734,6 +6856,16 @@
 			(type default)
 		)
 		(uuid "4c066494-5abe-4f98-9a4b-ae9878665257")
+	)
+	(wire
+		(pts
+			(xy 339.09 96.52) (xy 331.47 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cbd8cb7-e5e8-448a-8b4e-7b619b101b49")
 	)
 	(wire
 		(pts
@@ -6877,16 +7009,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 101.6) (xy 363.22 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56a21bf7-67da-479c-8286-3139149b5b49")
-	)
-	(wire
-		(pts
 			(xy 228.6 97.79) (xy 228.6 87.63)
 		)
 		(stroke
@@ -6944,6 +7066,26 @@
 			(type default)
 		)
 		(uuid "599f8654-f021-4d2f-ab07-757362d7a4a2")
+	)
+	(wire
+		(pts
+			(xy 397.51 74.93) (xy 402.59 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b5f26df-892b-44ef-9375-f106a5d941a1")
+	)
+	(wire
+		(pts
+			(xy 363.22 74.93) (xy 363.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e244494-fde4-4a35-bf4a-bc057d499827")
 	)
 	(wire
 		(pts
@@ -7074,6 +7216,16 @@
 			(type default)
 		)
 		(uuid "64f698b4-f471-45ea-8471-0d1f6e7ae807")
+	)
+	(wire
+		(pts
+			(xy 358.14 96.52) (xy 363.22 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "661744c9-5d9a-4544-a9bb-c5d5c6a0c982")
 	)
 	(wire
 		(pts
@@ -7367,6 +7519,16 @@
 	)
 	(wire
 		(pts
+			(xy 402.59 60.96) (xy 402.59 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "797b527f-92df-4771-b94a-6474ffc7f74a")
+	)
+	(wire
+		(pts
 			(xy 370.84 137.16) (xy 370.84 138.43)
 		)
 		(stroke
@@ -7467,6 +7629,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 93.98) (xy 339.09 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd46e67-adde-4e25-9b31-f50e4d8c015c")
+	)
+	(wire
+		(pts
 			(xy 298.45 115.57) (xy 290.83 115.57)
 		)
 		(stroke
@@ -7557,6 +7729,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 93.98) (xy 378.46 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8454e901-9b22-4cd9-ac51-f35342ec9f48")
+	)
+	(wire
+		(pts
 			(xy 281.94 134.62) (xy 281.94 123.19)
 		)
 		(stroke
@@ -7597,6 +7779,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 74.93) (xy 331.47 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "872796a3-7d7e-4628-9f5c-97b494efef36")
+	)
+	(wire
+		(pts
 			(xy 290.83 213.36) (xy 290.83 214.63)
 		)
 		(stroke
@@ -7617,7 +7809,7 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 238.76) (xy 365.76 101.6)
+			(xy 365.76 60.96) (xy 365.76 238.76)
 		)
 		(stroke
 			(width 0)
@@ -7737,6 +7929,16 @@
 	)
 	(wire
 		(pts
+			(xy 363.22 93.98) (xy 358.14 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c2f6741-a807-496c-9745-3ea78b6c58d2")
+	)
+	(wire
+		(pts
 			(xy 24.13 168.91) (xy 24.13 173.99)
 		)
 		(stroke
@@ -7767,7 +7969,7 @@
 	)
 	(wire
 		(pts
-			(xy 402.59 101.6) (xy 402.59 113.03)
+			(xy 402.59 96.52) (xy 402.59 113.03)
 		)
 		(stroke
 			(width 0)
@@ -7927,6 +8129,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 72.39) (xy 339.09 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9452c820-9777-4483-85ff-8813d18ce04b")
+	)
+	(wire
+		(pts
 			(xy 102.87 125.73) (xy 102.87 130.81)
 		)
 		(stroke
@@ -7974,16 +8186,6 @@
 			(type default)
 		)
 		(uuid "95db6497-0d6f-472b-b114-7f0d12244d91")
-	)
-	(wire
-		(pts
-			(xy 365.76 101.6) (xy 402.59 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9628619a-b9ae-4403-8092-06d2b6bf4913")
 	)
 	(wire
 		(pts
@@ -8087,6 +8289,16 @@
 	)
 	(wire
 		(pts
+			(xy 402.59 93.98) (xy 397.51 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dc2199d-08ce-4201-bbda-d1cd48a34d39")
+	)
+	(wire
+		(pts
 			(xy 100.33 246.38) (xy 100.33 247.65)
 		)
 		(stroke
@@ -8164,6 +8376,16 @@
 			(type default)
 		)
 		(uuid "a31cdccc-dbbb-4d90-9075-93e5863c2d06")
+	)
+	(wire
+		(pts
+			(xy 378.46 74.93) (xy 370.84 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3433b8b-09ee-4926-9cf4-66b0aac81ef2")
 	)
 	(wire
 		(pts
@@ -8407,7 +8629,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 238.76) (xy 326.39 101.6)
+			(xy 326.39 60.96) (xy 326.39 238.76)
 		)
 		(stroke
 			(width 0)
@@ -8697,6 +8919,16 @@
 	)
 	(wire
 		(pts
+			(xy 402.59 72.39) (xy 397.51 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd5d6025-3854-483d-ab4f-55f1ff6386a9")
+	)
+	(wire
+		(pts
 			(xy 322.58 115.57) (xy 322.58 134.62)
 		)
 		(stroke
@@ -8867,6 +9099,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 96.52) (xy 370.84 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca0f8c50-c8c4-44e7-b8eb-c7c527994b29")
+	)
+	(wire
+		(pts
 			(xy 90.17 138.43) (xy 90.17 144.78)
 		)
 		(stroke
@@ -9017,6 +9259,16 @@
 	)
 	(wire
 		(pts
+			(xy 370.84 92.71) (xy 370.84 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20ef399-666c-4bca-956d-bab35bc317ce")
+	)
+	(wire
+		(pts
 			(xy 100.33 256.54) (xy 100.33 257.81)
 		)
 		(stroke
@@ -9074,6 +9326,16 @@
 			(type default)
 		)
 		(uuid "d5d5f4e5-822e-4efc-85cd-874760613bbd")
+	)
+	(wire
+		(pts
+			(xy 363.22 60.96) (xy 363.22 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5eeee74-0e1a-4a07-8328-7994df23db4a")
 	)
 	(wire
 		(pts
@@ -9357,6 +9619,16 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 96.52) (xy 370.84 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f7351b-a8b5-4371-8029-3929202367e7")
+	)
+	(wire
+		(pts
 			(xy 290.83 234.95) (xy 290.83 236.22)
 		)
 		(stroke
@@ -9364,6 +9636,16 @@
 			(type default)
 		)
 		(uuid "e7a4cc8c-4923-4f14-a1cc-36ffccb2ec44")
+	)
+	(wire
+		(pts
+			(xy 339.09 74.93) (xy 331.47 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7a710f2-162e-448c-85e9-caf603fd2c57")
 	)
 	(wire
 		(pts
@@ -9567,6 +9849,16 @@
 	)
 	(wire
 		(pts
+			(xy 397.51 96.52) (xy 402.59 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5c1c035-22b6-43c1-a705-482dfe80a613")
+	)
+	(wire
+		(pts
 			(xy 233.68 97.79) (xy 233.68 87.63)
 		)
 		(stroke
@@ -9767,7 +10059,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 43.18) (xy 368.3 46.99)
+			(xy 321.31 35.56) (xy 321.31 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9896,7 +10188,7 @@
 		(uuid "302fe225-61ae-4fac-8d2d-afcbfb5b17d3")
 	)
 	(label "USR_SWTCH"
-		(at 345.44 35.56 0)
+		(at 298.45 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11795,7 +12087,7 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:TS-1187A-B-A-B")
-		(at 363.22 38.1 0)
+		(at 316.23 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11805,7 +12097,7 @@
 		(dnp no)
 		(uuid "10be5cd0-d594-43d7-b00c-3cbcdd179712")
 		(property "Reference" "SW3"
-			(at 363.22 31.242 0)
+			(at 316.23 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11815,7 +12107,7 @@
 			)
 		)
 		(property "Value" "USER"
-			(at 363.22 33.274 0)
+			(at 316.23 25.654 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11825,7 +12117,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5"
-			(at 363.22 50.8 0)
+			(at 316.23 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11836,7 +12128,7 @@
 			)
 		)
 		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_XKB-Enterprise-TS-1187-B-A-A_C318884.html"
-			(at 363.22 53.34 0)
+			(at 316.23 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11847,7 +12139,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 363.22 38.1 0)
+			(at 316.23 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11858,7 +12150,7 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connection(中国星坤)"
-			(at 363.22 55.88 0)
+			(at 316.23 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11869,7 +12161,7 @@
 			)
 		)
 		(property "MPN" "TS-1187A-B-A-B"
-			(at 363.22 58.42 0)
+			(at 316.23 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11880,7 +12172,7 @@
 			)
 		)
 		(property "LCSC Part" "C318884"
-			(at 363.22 60.96 0)
+			(at 316.23 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11891,7 +12183,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 363.22 38.1 0)
+			(at 316.23 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12830,6 +13122,136 @@
 			(project "christmas-tree"
 				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
+		(at 387.35 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1dceec69-e018-4c54-814a-d396f2c296c4")
+		(property "Reference" "LED35"
+			(at 387.985 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XL-1615RGBC-WS2812B"
+			(at 387.985 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_4P-L1.6-W1.5_XL-1615RGBC-WS2812B-1"
+			(at 387.35 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5349954.pdf"
+			(at 387.35 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 387.35 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT(成兴光)"
+			(at 387.35 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1615RGBC-2812B"
+			(at 387.35 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5349954"
+			(at 387.35 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5349954"
+			(at 387.35 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "0ca10218-e7c4-4356-b2d5-0624c9614f64")
+		)
+		(pin "2"
+			(uuid "81760658-e12c-4212-babe-e87952ee0c21")
+		)
+		(pin "1"
+			(uuid "995c4055-6c88-4013-8ed4-44310dc798e2")
+		)
+		(pin "4"
+			(uuid "d88baff2-1546-46e4-a225-a5aea0830b63")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "LED35")
 					(unit 1)
 				)
 			)
@@ -14057,7 +14479,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 368.3 46.99 0)
+		(at 321.31 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14068,7 +14490,7 @@
 		(fields_autoplaced yes)
 		(uuid "2bb82b47-6630-4389-a325-b493aa505bd6")
 		(property "Reference" "#PWR069"
-			(at 368.3 53.34 0)
+			(at 321.31 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14079,7 +14501,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 368.3 52.07 0)
+			(at 321.31 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14089,7 +14511,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 46.99 0)
+			(at 321.31 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14100,7 +14522,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 46.99 0)
+			(at 321.31 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14111,7 +14533,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 368.3 46.99 0)
+			(at 321.31 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19642,6 +20064,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 331.47 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7778ca58-5024-447b-92c7-9909d7b372ea")
+		(property "Reference" "#PWR0124"
+			(at 331.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 331.47 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 331.47 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9664b318-1971-4d57-b47f-f613da6e70ec")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
 		(at 266.7 262.89 0)
 		(unit 1)
@@ -20494,6 +20994,136 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
+		(at 387.35 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8394b737-e33f-44ae-8318-d4eff82fc309")
+		(property "Reference" "LED34"
+			(at 387.985 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XL-1615RGBC-WS2812B"
+			(at 387.985 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_4P-L1.6-W1.5_XL-1615RGBC-WS2812B-1"
+			(at 387.35 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5349954.pdf"
+			(at 387.35 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 387.35 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT(成兴光)"
+			(at 387.35 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1615RGBC-2812B"
+			(at 387.35 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5349954"
+			(at 387.35 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5349954"
+			(at 387.35 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "c8fa8f67-0600-4087-adae-5b9b524e1f4e")
+		)
+		(pin "2"
+			(uuid "e5b42b77-872e-4c82-a133-3f39ad65242c")
+		)
+		(pin "1"
+			(uuid "d955032b-8f7e-44ab-beba-abe4d65c0211")
+		)
+		(pin "4"
+			(uuid "6457e347-3fae-4ce6-9ac6-3d8c28b483f2")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "LED34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
 		(at 347.98 186.69 0)
 		(unit 1)
 		(body_style 1)
@@ -21231,6 +21861,136 @@
 	)
 	(symbol
 		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
+		(at 347.98 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c34d50f-7783-41b3-bcfc-1bb924a97221")
+		(property "Reference" "LED33"
+			(at 348.615 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XL-1615RGBC-WS2812B"
+			(at 348.615 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_4P-L1.6-W1.5_XL-1615RGBC-WS2812B-1"
+			(at 347.98 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5349954.pdf"
+			(at 347.98 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 347.98 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT(成兴光)"
+			(at 347.98 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1615RGBC-2812B"
+			(at 347.98 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5349954"
+			(at 347.98 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5349954"
+			(at 347.98 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "30a1207b-df9e-43f0-a5e3-17014a15c229")
+		)
+		(pin "2"
+			(uuid "d5565214-6c0b-4c7c-8325-91c6d9ecd2ef")
+		)
+		(pin "1"
+			(uuid "9bb53689-14b2-444c-8aa7-4dd0d61c8e8b")
+		)
+		(pin "4"
+			(uuid "8ddf3373-fbd3-467b-a274-3648f7a68787")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "LED33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
 		(at 266.7 186.69 0)
 		(unit 1)
 		(body_style 1)
@@ -21510,6 +22270,162 @@
 			(project "christmas-tree"
 				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
 					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 331.47 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92be44e0-14c1-48f9-8c7d-c8c22b5edd84")
+		(property "Reference" "#PWR0125"
+			(at 331.47 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 331.47 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 331.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b72c357-69d4-4937-8d68-319eb34cc633")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 331.47 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94f63108-c2f2-49d8-ac18-4f15513fceeb")
+		(property "Reference" "#PWR0123"
+			(at 331.47 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 331.47 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 331.47 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "035a5e93-03e3-490d-9bde-2e27ed7d69b4")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -22838,6 +23754,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 370.84 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aac67789-3c7c-4739-929d-84ddd96c3910")
+		(property "Reference" "#PWR0130"
+			(at 370.84 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 370.84 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 370.84 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "650ff4fc-cc1f-4c7e-8f4d-e6ad5ab23307")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 167.64 191.77 0)
 		(unit 1)
 		(body_style 1)
@@ -22909,6 +23903,84 @@
 			(project "christmas-tree"
 				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
 					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 370.84 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae95d3c7-71bc-46a7-b3b2-50f62f0c8c36")
+		(property "Reference" "#PWR0129"
+			(at 370.84 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 370.84 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370.84 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 370.84 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "280fc2ae-ee9f-4b29-8da4-dd765d61b48b")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -23715,6 +24787,84 @@
 			(project "christmas-tree"
 				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 331.47 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b592698e-192b-4b80-9e1d-dc5886f9b345")
+		(property "Reference" "#PWR0126"
+			(at 331.47 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 331.47 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 331.47 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 331.47 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e9aab2b-18dd-4243-b999-89af05333005")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -25571,6 +26721,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VBUS")
+		(at 370.84 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cef83aed-4191-49b9-8f17-d8f5124eaad1")
+		(property "Reference" "#PWR0127"
+			(at 370.84 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 370.84 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370.84 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 370.84 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "077f470c-9b44-4c58-a6fb-44f4f21b70f0")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
 		(at 307.34 186.69 0)
 		(unit 1)
@@ -25695,6 +26923,136 @@
 			(project "christmas-tree"
 				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
 					(reference "LED17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "easyeda2kicad:XL-1615RGBC-WS2812B")
+		(at 347.98 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d007584b-a520-44d2-8a06-a7a7f17fb229")
+		(property "Reference" "LED32"
+			(at 348.615 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "XL-1615RGBC-WS2812B"
+			(at 348.615 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "easyeda2kicad:LED-SMD_4P-L1.6-W1.5_XL-1615RGBC-WS2812B-1"
+			(at 347.98 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5349954.pdf"
+			(at 347.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 347.98 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT(成兴光)"
+			(at 347.98 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1615RGBC-2812B"
+			(at 347.98 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5349954"
+			(at 347.98 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5349954"
+			(at 347.98 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "7b7ff4cc-9245-4547-8632-7d9498d6e585")
+		)
+		(pin "2"
+			(uuid "d688560c-e08c-4131-bb8f-31971b685388")
+		)
+		(pin "1"
+			(uuid "3965c947-8389-4d32-8eae-4f80ef8ced0d")
+		)
+		(pin "4"
+			(uuid "340d37b4-cfec-4dd1-ae9b-c683eafdcc89")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "LED32")
 					(unit 1)
 				)
 			)
@@ -28726,6 +30084,84 @@
 			(project "christmas-tree"
 				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
 					(reference "#PWR0122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 370.84 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f87046ba-3c84-4c7d-9bb7-aded515aea6a")
+		(property "Reference" "#PWR0128"
+			(at 370.84 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 370.84 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 370.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 370.84 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "397a4a7c-c494-4e71-b03b-0e9ebb21f40a")
+		)
+		(instances
+			(project "christmas-tree"
+				(path "/addad811-4b4a-4af0-b85e-ee2fefa70dd0"
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
