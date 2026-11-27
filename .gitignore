@@ -53,3 +53,7 @@ _restore_back*
 # jlcpcb toolkit
 production/
 fabrication-toolkit-options.json
+
+# Rust firmware build artifacts
+firmware/target/
+*.uf2
