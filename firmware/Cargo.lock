@@ -646,6 +646,7 @@ dependencies = [
  "embedded-io-async 0.7.0",
  "embedded-storage",
  "log",
+ "smart-leds",
 ]
 
 [[package]]
