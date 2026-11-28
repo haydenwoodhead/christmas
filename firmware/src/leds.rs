@@ -1,3 +1,5 @@
+use core::ops::RangeInclusive;
+
 use smart_leds::{RGB8, brightness, gamma};
 
 pub const NUM_LEDS: usize = 34;
@@ -60,9 +62,10 @@ impl LEDs {
             gamma(self.data.into_iter()),
             brightness_value(&self.brightness),
         );
+
         self.data = core::array::from_fn(|_| adjusted.next().unwrap());
 
-        self.data
+        transpose(&self.data)
     }
 }
 
@@ -97,4 +100,51 @@ fn brightness_value(b: &Brightness) -> u8 {
         Brightness::High => 192,
         Brightness::Max => 255,
     }
+}
+
+const BOTTOM_LOGICAL: RangeInclusive<usize> = 0..=9;
+const SPLIT_LOGICAL: RangeInclusive<usize> = 10..=13;
+const SPLIT_LEFT_LOGICAL: RangeInclusive<usize> = 10..=11;
+const SPLIT_RIGHT_LOGICAL: RangeInclusive<usize> = 12..=13;
+
+const SPLIT_RIGHT_PHYSICAL: RangeInclusive<usize> = 0..=1;
+const SPLIT_LEFT_PHYSICAL: RangeInclusive<usize> = 12..=13;
+const BOTTOM_RUN_PHYSICAL: RangeInclusive<usize> = 2..=11;
+
+const MIDDLE_LONG: RangeInclusive<usize> = 14..=20;
+const MIDDLE_SHORT: RangeInclusive<usize> = 21..=26;
+const TOP: RangeInclusive<usize> = 27..=32;
+const STAR: usize = 33;
+
+// transpose takes a logical representation of the leds in
+// nice contiguous blocks per row from left to right and converts
+// them to the more messy physical layout
+fn transpose(data: &[RGB8; NUM_LEDS]) -> [RGB8; NUM_LEDS] {
+    let mut out = [RGB8::default(); NUM_LEDS];
+
+    // these are the first two physical leds to the right of the user button
+    out[SPLIT_RIGHT_PHYSICAL].copy_from_slice(&data[SPLIT_RIGHT_LOGICAL]);
+
+    // this is the bottom run but we actually flow from right to left physically
+    // so we need to reverse
+    out[BOTTOM_RUN_PHYSICAL].copy_from_slice(&data[BOTTOM_LOGICAL]);
+    out[BOTTOM_RUN_PHYSICAL].reverse();
+
+    // now we're back up to the left side of the split run
+    out[SPLIT_LEFT_PHYSICAL].copy_from_slice(&data[SPLIT_LEFT_LOGICAL]);
+
+    // the longer middle row doesn't need any shenanigans
+    out[MIDDLE_LONG].copy_from_slice(&data[MIDDLE_LONG]);
+
+    // middle short also needs reversing
+    out[MIDDLE_SHORT].copy_from_slice(&data[MIDDLE_SHORT]);
+    out[MIDDLE_SHORT].reverse();
+
+    // nothing fancy for the top row
+    out[TOP].copy_from_slice(&data[TOP]);
+
+    // or the star
+    out[STAR] = data[STAR];
+
+    out
 }
