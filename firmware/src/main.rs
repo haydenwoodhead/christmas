@@ -2,6 +2,8 @@
 #![no_main]
 
 mod leds;
+mod themes;
+mod types;
 
 use embassy_executor::Spawner;
 use embassy_rp::bind_interrupts;
