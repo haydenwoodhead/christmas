@@ -5,9 +5,19 @@ use smart_leds::{RGB8, brightness, gamma};
 pub const NUM_LEDS: usize = 34;
 
 enum Theme {
-    Red,
-    Blue,
-    Green,
+    Red(StaticTheme),
+    Green(StaticTheme),
+    Blue(StaticTheme),
+}
+
+impl Theme {
+    fn mutate(&mut self, data: &mut [RGB8; NUM_LEDS]) {
+        match self {
+            Theme::Red(static_theme) => static_theme.mutate(data),
+            Theme::Green(static_theme) => static_theme.mutate(data),
+            Theme::Blue(static_theme) => static_theme.mutate(data),
+        }
+    }
 }
 
 enum Brightness {
@@ -28,7 +38,7 @@ impl LEDs {
         LEDs {
             data: [RGB8::default(); NUM_LEDS],
             brightness: Brightness::High,
-            theme: Theme::Red,
+            theme: Theme::Red(StaticTheme::new(RGB8::new(255, 0, 0))),
         }
     }
 }
@@ -45,18 +55,14 @@ impl LEDs {
 
     pub fn change_theme(&mut self) {
         self.theme = match self.theme {
-            Theme::Red => Theme::Blue,
-            Theme::Blue => Theme::Green,
-            Theme::Green => Theme::Red,
+            Theme::Red(_) => Theme::Blue(StaticTheme::new(RGB8::new(0, 0, 255))),
+            Theme::Blue(_) => Theme::Green(StaticTheme::new(RGB8::new(0, 255, 0))),
+            Theme::Green(_) => Theme::Red(StaticTheme::new(RGB8::new(255, 0, 0))),
         }
     }
 
     pub fn render(&mut self) -> [RGB8; NUM_LEDS] {
-        match self.theme {
-            Theme::Red => all_red(&mut self.data),
-            Theme::Blue => all_blue(&mut self.data),
-            Theme::Green => all_green(&mut self.data),
-        };
+        self.theme.mutate(&mut self.data);
 
         let mut adjusted = brightness(
             gamma(self.data.into_iter()),
@@ -66,30 +72,6 @@ impl LEDs {
         self.data = core::array::from_fn(|_| adjusted.next().unwrap());
 
         transpose(&self.data)
-    }
-}
-
-fn all_red(data: &mut [RGB8; NUM_LEDS]) {
-    for led in data.iter_mut() {
-        led.r = 255;
-        led.b = 0;
-        led.g = 0;
-    }
-}
-
-fn all_blue(data: &mut [RGB8; NUM_LEDS]) {
-    for led in data.iter_mut() {
-        led.r = 0;
-        led.b = 255;
-        led.g = 0;
-    }
-}
-
-fn all_green(data: &mut [RGB8; NUM_LEDS]) {
-    for led in data.iter_mut() {
-        led.r = 0;
-        led.b = 0;
-        led.g = 255;
     }
 }
 
@@ -147,4 +129,20 @@ fn transpose(data: &[RGB8; NUM_LEDS]) -> [RGB8; NUM_LEDS] {
     out[STAR] = data[STAR];
 
     out
+}
+
+struct StaticTheme {
+    colour: RGB8,
+}
+
+impl StaticTheme {
+    fn new(colour: RGB8) -> Self {
+        Self { colour }
+    }
+
+    fn mutate(&mut self, data: &mut [RGB8; NUM_LEDS]) {
+        for led in data.iter_mut() {
+            *led = self.colour;
+        }
+    }
 }
