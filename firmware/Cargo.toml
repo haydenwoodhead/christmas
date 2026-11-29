@@ -32,7 +32,6 @@ embassy-rp = { version = "0.10.0", features = [
     "critical-section-impl",
     "rp2040",
 ] }
-embassy-usb-logger = "0.6.0"
 log = "0.4.35"
 smart-leds = "0.4.0"
 heapless = "0.9.4"
