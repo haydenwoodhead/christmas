@@ -31,10 +31,6 @@ fp-info-cache
 *.dsn
 *.ses
 
-# Exported BOM files
-*.xml
-*.csv
-
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
 
@@ -51,7 +47,6 @@ analysis/
 _restore_back*
 
 # jlcpcb toolkit
-production/
 fabrication-toolkit-options.json
 
 # Rust firmware build artifacts
