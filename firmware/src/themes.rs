@@ -2,10 +2,12 @@ use embassy_rp::clocks::RoscRng;
 use heapless::Vec;
 use smart_leds::{
     RGB8,
-    colors::{BLUE, GOLD, GREEN, PURPLE, RED},
+    colors::{BLUE, GOLD, GREEN, PURPLE, RED, WHITE},
 };
 
-use crate::types::{NUM_LEDS, Tree};
+use crate::types::{
+    BOTTOM_LOGICAL, MIDDLE_LONG, MIDDLE_SHORT, NUM_LEDS, SPLIT_LOGICAL, STAR, TOP, Tree,
+};
 
 #[derive(Clone, Copy)]
 enum Direction {
@@ -139,24 +141,26 @@ fn apply_brightness(led: &mut RGB8, brightness: u8) {
 }
 
 pub struct Wheel {
-    pos: f32,
+    pos: u8,
+    ticks: u8,
 }
 
 impl Wheel {
     pub fn new() -> Self {
-        Self { pos: 0.0 }
+        Self { pos: 0, ticks: 0 }
     }
 
     pub fn mutate(&mut self, data: &mut Tree) {
-        let colour = wheel(self.pos as u8);
+        let colour = wheel(self.pos);
 
         for led in data.iter_mut() {
             *led = colour;
         }
 
-        self.pos += 0.125;
-        if self.pos >= 255.0 {
-            self.pos = 0.0
+        self.ticks += 1;
+        if self.ticks >= 8 {
+            self.pos = self.pos.wrapping_add(1);
+            self.ticks = 0;
         }
     }
 }
@@ -173,4 +177,115 @@ fn wheel(mut wheel_pos: u8) -> RGB8 {
     }
     wheel_pos -= 170;
     (wheel_pos * 3, 255 - wheel_pos * 3, 0).into()
+}
+
+// and the ones below here are fully AI generated with
+// "Add a couple more cool themes"
+
+pub struct RainbowWave {
+    pos: u16,
+}
+
+impl RainbowWave {
+    pub fn new() -> Self {
+        Self { pos: 0 }
+    }
+
+    pub fn mutate(&mut self, data: &mut Tree) {
+        let base = (self.pos >> 2) as u8;
+        let rows = [
+            BOTTOM_LOGICAL,
+            SPLIT_LOGICAL,
+            MIDDLE_LONG,
+            MIDDLE_SHORT,
+            TOP,
+            STAR..=STAR,
+        ];
+
+        for (row_idx, range) in rows.into_iter().enumerate() {
+            let colour = wheel(base.wrapping_sub((row_idx as u8) * 42));
+            for led in &mut data[range] {
+                *led = colour;
+            }
+        }
+
+        self.pos = self.pos.wrapping_add(1);
+    }
+}
+
+pub struct CandyCane {
+    ticks: u8,
+    offset: usize,
+}
+
+impl CandyCane {
+    pub fn new() -> Self {
+        Self {
+            ticks: 0,
+            offset: 0,
+        }
+    }
+
+    pub fn mutate(&mut self, data: &mut Tree) {
+        for (idx, led) in data.iter_mut().enumerate() {
+            if idx == STAR {
+                *led = GOLD;
+            } else if ((idx + self.offset) / 2).is_multiple_of(2) {
+                *led = RED;
+            } else {
+                *led = WHITE;
+            }
+        }
+
+        self.ticks += 1;
+        if self.ticks >= 15 {
+            self.ticks = 0;
+            self.offset = (self.offset + 1) % 4;
+        }
+    }
+}
+
+pub struct Snowfall {
+    sparkles: [u8; NUM_LEDS],
+    ticks: u8,
+}
+
+impl Snowfall {
+    pub fn new() -> Self {
+        Self {
+            sparkles: [0; NUM_LEDS],
+            ticks: 0,
+        }
+    }
+
+    pub fn mutate(&mut self, data: &mut Tree) {
+        const ICE_BLUE: RGB8 = RGB8::new(20, 80, 220);
+        const SNOW_WHITE: RGB8 = RGB8::new(220, 235, 255);
+
+        self.ticks += 1;
+        if self.ticks >= 12 {
+            self.ticks = 0;
+            let idx = (RoscRng::next_u8() as usize) % STAR;
+            self.sparkles[idx] = 255;
+        }
+
+        for (idx, led) in data.iter_mut().enumerate() {
+            if idx == STAR {
+                *led = SNOW_WHITE;
+            } else {
+                *led = lerp_rgb(ICE_BLUE, SNOW_WHITE, self.sparkles[idx]);
+                self.sparkles[idx] = self.sparkles[idx].saturating_sub(3);
+            }
+        }
+    }
+}
+
+fn lerp_rgb(a: RGB8, b: RGB8, t: u8) -> RGB8 {
+    let mix = |x: u8, y: u8| -> u8 {
+        let x = x as u16;
+        let y = y as u16;
+        let t = t as u16;
+        ((x * (255 - t) + y * t) / 255) as u8
+    };
+    RGB8::new(mix(a.r, b.r), mix(a.g, b.g), mix(a.b, b.b))
 }

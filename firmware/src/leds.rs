@@ -1,7 +1,7 @@
 use smart_leds::{brightness, gamma};
 
 use crate::{
-    themes::{Twinkling, Wheel},
+    themes::{CandyCane, RainbowWave, Snowfall, Twinkling, Wheel},
     types::{
         BOTTOM_LOGICAL, BOTTOM_RUN_PHYSICAL, MIDDLE_LONG, MIDDLE_SHORT, SPLIT_LEFT_LOGICAL,
         SPLIT_LEFT_PHYSICAL, SPLIT_RIGHT_LOGICAL, SPLIT_RIGHT_PHYSICAL, STAR, TOP, Tree, new_tree,
@@ -12,6 +12,9 @@ enum Theme {
     RedAndGreen(Twinkling),
     MutliColour(Twinkling),
     Wheel(Wheel),
+    RainbowWave(RainbowWave),
+    CandyCane(CandyCane),
+    Snowfall(Snowfall),
 }
 
 impl Theme {
@@ -20,6 +23,9 @@ impl Theme {
             Theme::RedAndGreen(t) => t.mutate(data),
             Theme::MutliColour(t) => t.mutate(data),
             Theme::Wheel(t) => t.mutate(data),
+            Theme::RainbowWave(t) => t.mutate(data),
+            Theme::CandyCane(t) => t.mutate(data),
+            Theme::Snowfall(t) => t.mutate(data),
         }
     }
 }
@@ -61,7 +67,10 @@ impl LEDs {
         self.theme = match self.theme {
             Theme::RedAndGreen(_) => Theme::MutliColour(Twinkling::new_multi_colour()),
             Theme::MutliColour(_) => Theme::Wheel(Wheel::new()),
-            Theme::Wheel(_) => Theme::RedAndGreen(Twinkling::new_red_and_green()),
+            Theme::Wheel(_) => Theme::RainbowWave(RainbowWave::new()),
+            Theme::RainbowWave(_) => Theme::CandyCane(CandyCane::new()),
+            Theme::CandyCane(_) => Theme::Snowfall(Snowfall::new()),
+            Theme::Snowfall(_) => Theme::RedAndGreen(Twinkling::new_red_and_green()),
         }
     }
 
