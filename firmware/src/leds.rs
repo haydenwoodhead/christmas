@@ -1,7 +1,7 @@
 use smart_leds::{RGB8, brightness, gamma};
 
 use crate::{
-    themes::{RedAndGreen, StaticTheme},
+    themes::{Static, Twinkling},
     types::{
         BOTTOM_LOGICAL, BOTTOM_RUN_PHYSICAL, MIDDLE_LONG, MIDDLE_SHORT, SPLIT_LEFT_LOGICAL,
         SPLIT_LEFT_PHYSICAL, SPLIT_RIGHT_LOGICAL, SPLIT_RIGHT_PHYSICAL, STAR, TOP, Tree, new_tree,
@@ -9,8 +9,9 @@ use crate::{
 };
 
 enum Theme {
-    Red(StaticTheme),
-    RedAndGreen(RedAndGreen),
+    Red(Static),
+    RedAndGreen(Twinkling),
+    MutliColour(Twinkling),
 }
 
 impl Theme {
@@ -18,6 +19,7 @@ impl Theme {
         match self {
             Theme::Red(t) => t.mutate(data),
             Theme::RedAndGreen(t) => t.mutate(data),
+            Theme::MutliColour(t) => t.mutate(data),
         }
     }
 }
@@ -40,7 +42,7 @@ impl LEDs {
         LEDs {
             data: new_tree(),
             brightness: Brightness::High,
-            theme: Theme::Red(StaticTheme::new(RGB8::new(255, 0, 0))),
+            theme: Theme::Red(Static::new(RGB8::new(255, 0, 0))),
         }
     }
 }
@@ -57,8 +59,9 @@ impl LEDs {
 
     pub fn change_theme(&mut self) {
         self.theme = match self.theme {
-            Theme::RedAndGreen(_) => Theme::Red(StaticTheme::new(RGB8::new(0, 150, 255))),
-            Theme::Red(_) => Theme::RedAndGreen(RedAndGreen::new()),
+            Theme::RedAndGreen(_) => Theme::MutliColour(Twinkling::new_multi_colour()),
+            Theme::MutliColour(_) => Theme::Red(Static::new(RGB8::new(0, 150, 255))),
+            Theme::Red(_) => Theme::RedAndGreen(Twinkling::new_red_and_green()),
         }
     }
 
