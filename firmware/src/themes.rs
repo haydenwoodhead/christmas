@@ -7,22 +7,6 @@ use smart_leds::{
 
 use crate::types::{NUM_LEDS, Tree};
 
-pub struct Static {
-    colour: RGB8,
-}
-
-impl Static {
-    pub fn new(colour: RGB8) -> Self {
-        Self { colour }
-    }
-
-    pub fn mutate(&mut self, data: &mut Tree) {
-        for led in data.iter_mut() {
-            *led = self.colour;
-        }
-    }
-}
-
 #[derive(Clone, Copy)]
 enum Direction {
     Up,
@@ -58,7 +42,7 @@ pub struct Twinkling {
     since_last_new_twinkle: u8,
 }
 
-const FADE_ITERATIONS: u8 = 60;
+const FADE_ITERATIONS: u8 = 55;
 const FADE_STEP: u8 = 3;
 const MIN_BRIGHTNESS: u8 = 255 - FADE_ITERATIONS * FADE_STEP;
 
@@ -154,14 +138,39 @@ fn apply_brightness(led: &mut RGB8, brightness: u8) {
     led.b = ((led.b as u16 * (brightness as u16 + 1)) / 256) as u8;
 }
 
-struct Wheel {}
+pub struct Wheel {
+    pos: f32,
+}
 
 impl Wheel {
-    fn new() -> Self {
-        Self {}
+    pub fn new() -> Self {
+        Self { pos: 0.0 }
     }
 
     pub fn mutate(&mut self, data: &mut Tree) {
-        for led in data.iter_mut() {}
+        let colour = wheel(self.pos as u8);
+
+        for led in data.iter_mut() {
+            *led = colour;
+        }
+
+        self.pos += 0.125;
+        if self.pos >= 255.0 {
+            self.pos = 0.0
+        }
     }
+}
+
+// wheel shamelessly copied from the embassy rs example
+fn wheel(mut wheel_pos: u8) -> RGB8 {
+    wheel_pos = 255 - wheel_pos;
+    if wheel_pos < 85 {
+        return (255 - wheel_pos * 3, 0, wheel_pos * 3).into();
+    }
+    if wheel_pos < 170 {
+        wheel_pos -= 85;
+        return (0, wheel_pos * 3, 255 - wheel_pos * 3).into();
+    }
+    wheel_pos -= 170;
+    (wheel_pos * 3, 255 - wheel_pos * 3, 0).into()
 }
