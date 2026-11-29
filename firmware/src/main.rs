@@ -8,25 +8,17 @@ mod types;
 use embassy_executor::Spawner;
 use embassy_rp::bind_interrupts;
 use embassy_rp::gpio::{Input, Pull};
-use embassy_rp::peripherals::{DMA_CH0, PIO0, USB};
+use embassy_rp::peripherals::{DMA_CH0, PIO0};
 use embassy_rp::pio::{self, Pio};
 use embassy_rp::pio_programs::ws2812::{PioWs2812, PioWs2812Program};
-use embassy_rp::usb::{self, Driver};
 use embassy_time::{Duration, Instant, Ticker};
-use log::info;
 
 use crate::leds::LEDs;
 
 bind_interrupts!(struct Irqs {
     PIO0_IRQ_0 => pio::InterruptHandler<PIO0>;
-    USBCTRL_IRQ => usb::InterruptHandler<USB>;
     DMA_IRQ_0 => embassy_rp::dma::InterruptHandler<DMA_CH0>;
 });
-
-#[embassy_executor::task]
-async fn logger_task(driver: Driver<'static, USB>) {
-    embassy_usb_logger::run!(1024, log::LevelFilter::Info, driver);
-}
 
 const LONG_PRESS: Duration = Duration::from_millis(650);
 
@@ -37,13 +29,8 @@ enum ButtonState {
 }
 
 #[embassy_executor::main]
-async fn main(spawner: Spawner) -> ! {
+async fn main(_spawner: Spawner) -> ! {
     let p = embassy_rp::init(Default::default());
-
-    let driver = Driver::new(p.USB, Irqs);
-    spawner.spawn(logger_task(driver).unwrap());
-
-    info!("booting");
 
     let Pio {
         mut common, sm0, ..
